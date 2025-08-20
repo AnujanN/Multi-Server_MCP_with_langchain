@@ -1,0 +1,33 @@
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated Files
+*.log
+*.tmp
+task_*.txt
+demo_*.txt
+*_report.txt
+
+# Build & Distribution
+build/
+dist/
+*.egg-info/
